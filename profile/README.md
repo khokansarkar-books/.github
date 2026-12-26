@@ -26,6 +26,28 @@ Build, govern and run data and AI on Databricks
 </tr>
 </table>
 
+## Databricks Certification Series
+
+Study guides with hands-on labs and two full practice exams each
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://github.com/khokansarkar-books/databricks-data-engineer-associate-book"><img src="https://raw.githubusercontent.com/khokansarkar-books/databricks-data-engineer-associate-book/main/docs/images/cover.jpg" alt="Databricks Certified Data Engineer Associate Study Guide cover" width="150"></a><br><b>Databricks Certified Data Engineer Associate Study Guide</b><br><a href="https://github.com/khokansarkar-books/databricks-data-engineer-associate-book">Code</a></td>
+<td align="center" valign="top" width="50%"><a href="https://github.com/khokansarkar-books/databricks-data-engineer-professional-book"><img src="https://raw.githubusercontent.com/khokansarkar-books/databricks-data-engineer-professional-book/main/docs/images/cover.jpg" alt="Databricks Certified Data Engineer Professional Study Guide cover" width="150"></a><br><b>Databricks Certified Data Engineer Professional Study Guide</b><br><a href="https://github.com/khokansarkar-books/databricks-data-engineer-professional-book">Code</a></td>
+</tr>
+</table>
+
+## Databricks Interview Guide Series
+
+111 questions and answers in each guide
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://github.com/khokansarkar-books/databricks-data-engineer-interview-book"><img src="https://raw.githubusercontent.com/khokansarkar-books/databricks-data-engineer-interview-book/main/docs/images/cover.jpg" alt="Databricks Data Engineer Interview Guide cover" width="150"></a><br><b>Databricks Data Engineer Interview Guide</b><br><a href="https://github.com/khokansarkar-books/databricks-data-engineer-interview-book">Code</a> · <a href="https://www.amazon.com/dp/B0HV2236TZ">Amazon</a></td>
+<td align="center" valign="top" width="50%"><a href="https://github.com/khokansarkar-books/databricks-data-architect-interview-book"><img src="https://raw.githubusercontent.com/khokansarkar-books/databricks-data-architect-interview-book/main/docs/images/cover.jpg" alt="Databricks Data Architect Interview Guide cover" width="150"></a><br><b>Databricks Data Architect Interview Guide</b><br><a href="https://github.com/khokansarkar-books/databricks-data-architect-interview-book">Code</a> · <a href="https://www.amazon.com/dp/B0HTC3R7JG">Amazon</a></td>
+</tr>
+</table>
+
 ## Snowflake Data and AI Engineering Series
 
 Data pipelines and governed AI on Snowflake
@@ -47,28 +69,6 @@ Complete guides to the wider data and AI stack
 <td align="center" valign="top" width="25%"><a href="https://github.com/khokansarkar-books/fabric-unified-analytics-book"><img src="https://raw.githubusercontent.com/khokansarkar-books/fabric-unified-analytics-book/main/docs/images/cover.jpg" alt="Mastering Microsoft Fabric and Fabric IQ cover" width="150"></a><br><b>Mastering Microsoft Fabric and Fabric IQ</b><br><a href="https://github.com/khokansarkar-books/fabric-unified-analytics-book">Code</a> · <a href="https://www.amazon.com/dp/B0HW2NZ1LL">Amazon</a></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/khokansarkar-books/duckdb-motherduck-analytics-book"><img src="https://raw.githubusercontent.com/khokansarkar-books/duckdb-motherduck-analytics-book/main/docs/images/cover.jpg" alt="Mastering DuckDB and MotherDuck cover" width="150"></a><br><b>Mastering DuckDB and MotherDuck</b><br><a href="https://github.com/khokansarkar-books/duckdb-motherduck-analytics-book">Code</a> · <a href="https://www.amazon.com/dp/B0HWZZ7B24">Amazon</a></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/khokansarkar-books/ontology-knowledge-graphs-book"><img src="https://raw.githubusercontent.com/khokansarkar-books/ontology-knowledge-graphs-book/main/docs/images/cover.jpg" alt="Mastering Enterprise Ontology and Knowledge Graphs cover" width="150"></a><br><b>Mastering Enterprise Ontology and Knowledge Graphs</b><br><a href="https://github.com/khokansarkar-books/ontology-knowledge-graphs-book">Code</a> · <a href="https://www.amazon.com/dp/B0HX15Z84L">Amazon</a></td>
-</tr>
-</table>
-
-## Databricks Interview Guide Series
-
-111 questions and answers in each guide
-
-<table>
-<tr>
-<td align="center" valign="top" width="50%"><a href="https://github.com/khokansarkar-books/databricks-data-engineer-interview-book"><img src="https://raw.githubusercontent.com/khokansarkar-books/databricks-data-engineer-interview-book/main/docs/images/cover.jpg" alt="Databricks Data Engineer Interview Guide cover" width="150"></a><br><b>Databricks Data Engineer Interview Guide</b><br><a href="https://github.com/khokansarkar-books/databricks-data-engineer-interview-book">Code</a> · <a href="https://www.amazon.com/dp/B0HV2236TZ">Amazon</a></td>
-<td align="center" valign="top" width="50%"><a href="https://github.com/khokansarkar-books/databricks-data-architect-interview-book"><img src="https://raw.githubusercontent.com/khokansarkar-books/databricks-data-architect-interview-book/main/docs/images/cover.jpg" alt="Databricks Data Architect Interview Guide cover" width="150"></a><br><b>Databricks Data Architect Interview Guide</b><br><a href="https://github.com/khokansarkar-books/databricks-data-architect-interview-book">Code</a> · <a href="https://www.amazon.com/dp/B0HTC3R7JG">Amazon</a></td>
-</tr>
-</table>
-
-## Databricks Certification Series
-
-Study guides with hands-on labs and two full practice exams each
-
-<table>
-<tr>
-<td align="center" valign="top" width="50%"><a href="https://github.com/khokansarkar-books/databricks-data-engineer-associate-book"><img src="https://raw.githubusercontent.com/khokansarkar-books/databricks-data-engineer-associate-book/main/docs/images/cover.jpg" alt="Databricks Certified Data Engineer Associate Study Guide cover" width="150"></a><br><b>Databricks Certified Data Engineer Associate Study Guide</b><br><a href="https://github.com/khokansarkar-books/databricks-data-engineer-associate-book">Code</a></td>
-<td align="center" valign="top" width="50%"><a href="https://github.com/khokansarkar-books/databricks-data-engineer-professional-book"><img src="https://raw.githubusercontent.com/khokansarkar-books/databricks-data-engineer-professional-book/main/docs/images/cover.jpg" alt="Databricks Certified Data Engineer Professional Study Guide cover" width="150"></a><br><b>Databricks Certified Data Engineer Professional Study Guide</b><br><a href="https://github.com/khokansarkar-books/databricks-data-engineer-professional-book">Code</a></td>
 </tr>
 </table>
 
