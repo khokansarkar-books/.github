@@ -33,7 +33,7 @@ Study guides with hands-on labs and two full practice exams each
 <table>
 <tr>
 <td align="center" valign="top" width="50%"><a href="https://github.com/khokansarkar-books/databricks-data-engineer-associate-book"><img src="https://raw.githubusercontent.com/khokansarkar-books/databricks-data-engineer-associate-book/main/docs/images/cover.jpg" alt="Databricks Certified Data Engineer Associate Study Guide cover" width="150"></a><br><b>Databricks Certified Data Engineer Associate Study Guide</b><br><a href="https://github.com/khokansarkar-books/databricks-data-engineer-associate-book">Code</a></td>
-<td align="center" valign="top" width="50%"><a href="https://github.com/khokansarkar-books/databricks-data-engineer-professional-book"><img src="https://raw.githubusercontent.com/khokansarkar-books/databricks-data-engineer-professional-book/main/docs/images/cover.jpg" alt="Databricks Certified Data Engineer Professional Study Guide cover" width="150"></a><br><b>Databricks Certified Data Engineer Professional Study Guide</b><br><a href="https://github.com/khokansarkar-books/databricks-data-engineer-professional-book">Code</a></td>
+<td align="center" valign="top" width="50%"><a href="https://github.com/khokansarkar-books/databricks-data-engineer-professional-book"><img src="https://raw.githubusercontent.com/khokansarkar-books/databricks-data-engineer-professional-book/main/docs/images/cover.jpg" alt="Databricks Certified Data Engineer Professional Study Guide cover" width="150"></a><br><b>Databricks Certified Data Engineer Professional Study Guide</b><br><a href="https://github.com/khokansarkar-books/databricks-data-engineer-professional-book">Code</a> · <a href="https://www.amazon.com/dp/B0HW61BS88">Amazon</a></td>
 </tr>
 </table>
 
